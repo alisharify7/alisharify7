@@ -1,0 +1,23 @@
+name: Latest blog posts
+
+# Pulls the newest posts from the ali-sharify.ir RSS feed into README.md
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://www.ali-sharify.ir/blogs/rss.xml"
+          max_post_count: 5
+          template: "- [$title]($url) — $date $newline"
+          date_format: "mmm dd, yyyy"
+          commit_message: "Update latest blog posts"
