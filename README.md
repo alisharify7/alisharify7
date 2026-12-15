@@ -85,12 +85,11 @@
 
 <div dir="rtl">
 
-<!-- BLOG-POST-LIST:START -->
-- [Kubernetes از صفر، قسمت دوم: چرا Pod من Pending می مونه یا OOMKilled می شه؟](https://www.ali-sharify.ir/blogs/kubernetes-series-02-requests-limits-and-scheduling/) — Dec 02, 2026
-- [یادگیری AI از صفر، جلسه اول: اصلا هوش مصنوعی چیه؟](https://www.ali-sharify.ir/blogs/ai-learning-series-01-what-is-ai/) — Sep 13, 2026
-- [سینگولاریتی چیه و آیا واقعا بهش نزدیکیم؟](https://www.ali-sharify.ir/blogs/technological-singularity-are-we-close/) — Sep 04, 2026
-- [Kubernetes از صفر، قسمت اول: داخل کلاستر واقعا چه خبره؟](https://www.ali-sharify.ir/blogs/kubernetes-architecture-and-traffic-flow/) — Sep 04, 2026
-- [گنو، لینوکس و آزادی نرم افزار](https://www.ali-sharify.ir/blogs/gnu-linux-and-software-freedom/) — Sep 04, 2026
+<!-- BLOG-POST-LIST:START -->- [Kubernetes از صفر، قسمت دوم: چرا Pod من Pending می مونه یا OOMKilled می شه؟](https://www.ali-sharify.ir/blogs/kubernetes-series-02-requests-limits-and-scheduling/) — Dec 02, 2026 
+- [یادگیری AI از صفر، جلسه اول: اصلا هوش مصنوعی چیه؟](https://www.ali-sharify.ir/blogs/ai-learning-series-01-what-is-ai/) — Sep 13, 2026 
+- [سینگولاریتی چیه و آیا واقعا بهش نزدیکیم؟](https://www.ali-sharify.ir/blogs/technological-singularity-are-we-close/) — Sep 04, 2026 
+- [Kubernetes از صفر، قسمت اول: داخل کلاستر واقعا چه خبره؟](https://www.ali-sharify.ir/blogs/kubernetes-architecture-and-traffic-flow/) — Sep 04, 2026 
+- [گنو، لینوکس و آزادی نرم افزار](https://www.ali-sharify.ir/blogs/gnu-linux-and-software-freedom/) — Sep 04, 2026 
 <!-- BLOG-POST-LIST:END -->
 
 </div>
